@@ -17,15 +17,15 @@ Over 7,802 files (written by `docflow export`).
 | table_check | `core:table_column_empty` | info | 437 | 5.6% | 3,102 |
 | table_check | `core:table_total` | warning | 497 | 6.4% | 1,963 |
 | table_check | `core:scan_table_unstructured` | info | 171 | 2.2% | 285 |
-| role_check | `core:section_inferred` | info | 1,369 | 17.5% | 1,735 |
-| role_check | `core:role_missing` | warning | 970 | 12.4% | 1,283 |
+| role_check | `core:role_missing` | warning | 957 | 12.3% | 1,239 |
+| role_check | `core:section_inferred` | info | 729 | 9.3% | 817 |
 | role_check | `core:running_header` | warning | 178 | 2.3% | 522 |
-| role_check | `core:marker_sequence` | warning | 340 | 4.4% | 394 |
-| role_check | `core:value_missing` | warning | 243 | 3.1% | 243 |
-| role_check | `core:section_missing` | warning | 126 | 1.6% | 126 |
+| role_check | `core:marker_sequence` | warning | 399 | 5.1% | 458 |
+| role_check | `core:value_missing` | warning | 246 | 3.2% | 246 |
+| role_check | `core:section_missing` | warning | 124 | 1.6% | 124 |
 | role_check | `core:date_order` | warning | 100 | 1.3% | 100 |
 | role_check | `core:page_number` | warning | 22 | 0.3% | 41 |
-| block_check | `core:block_unfinished` | info | 2,350 | 30.1% | 7,304 |
-| block_check | `core:table_review` | info | 2,074 | 26.6% | 3,475 |
-| block_check | `core:lines_run_together` | info | 364 | 4.7% | 387 |
+| block_check | `core:block_unfinished` | info | 1,879 | 24.1% | 5,752 |
+| block_check | `core:table_review` | info | 2,074 | 26.6% | 3,478 |
+| block_check | `core:lines_run_together` | info | 368 | 4.7% | 391 |
 <!-- /issues -->
