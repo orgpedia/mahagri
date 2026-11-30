@@ -6,7 +6,7 @@
     "sha256": "0ac7b94c2c7d86b01380f2b9ff664bedec847143c23237ea28cbb73a3b3b29b6"
   },
   "state": {
-    "last_revision": 51,
+    "last_revision": 68,
     "edits_file": "202112201710212201.pdf.edits.yml",
     "steps": {},
     "edits_hash": ""
@@ -17,23 +17,13 @@
     "by_code": {
       "core:block_unfinished": {
         "severity": "info",
-        "count": 1,
+        "count": 3,
         "step": "block_check"
       },
       "core:role_missing": {
         "severity": "warning",
         "count": 1,
         "step": "role_check"
-      },
-      "core:scan_table_unstructured": {
-        "severity": "info",
-        "count": 1,
-        "step": "table_check"
-      },
-      "core:table_review": {
-        "severity": "info",
-        "count": 1,
-        "step": "block_check"
       },
       "core:text_by_ocr": {
         "severity": "info",
@@ -102,12 +92,47 @@
       "task": "value_tagger",
       "version": "1",
       "config_hash": "a4cacb04eb078be5"
+    },
+    "text_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    },
+    "page_ocr": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "d4c394364a300c45"
+    },
+    "ocr_doubt": {
+      "task": "ocr_agreement",
+      "version": "1",
+      "config_hash": "bafa54be4d21df5e"
+    },
+    "budget_ocr": {
+      "task": "budget_tagger",
+      "version": "1",
+      "config_hash": "3feeda465e823c2e"
+    },
+    "gcv_page": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "e4e534f5976d2e9a"
+    },
+    "words": {
+      "task": "pick",
+      "version": "1",
+      "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/202112201710212201.pdf.govdoc.json.zst",
-    "sha256": "5621bef524a7221088a23d3d153fca257c504fe416c6c59819cc5add1891f0c4",
-    "size": 47590,
-    "revision": 44
+    "sha256": "185f81300bc7f8dbee37a1b7e2f6ed844aec5ea0fa07fd5fe63867736d254445",
+    "size": 51070,
+    "revision": 68
   }
 }
