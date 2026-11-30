@@ -6,14 +6,14 @@
     "sha256": "2a3b6eaeaaf0a27bc99c86db1ad1e926e5445ea2272097df8040dcf4ba12b4d0"
   },
   "state": {
-    "last_revision": 23,
+    "last_revision": 33,
     "edits_file": "201901181447586701.pdf.edits.yml",
     "edits_hash": "",
     "steps": {}
   },
   "status": "done",
   "issues": {
-    "total": 64,
+    "total": 69,
     "by_code": {
       "core:cell_spill": {
         "severity": "warning",
@@ -25,10 +25,20 @@
         "count": 1,
         "step": "role_check"
       },
+      "core:table_column_empty": {
+        "severity": "info",
+        "count": 1,
+        "step": "table_check"
+      },
       "core:table_review": {
         "severity": "info",
         "count": 8,
         "step": "block_check"
+      },
+      "core:table_rows_missing": {
+        "severity": "warning",
+        "count": 4,
+        "step": "table_check"
       },
       "core:text_by_ocr": {
         "severity": "info",
@@ -61,22 +71,22 @@
     "lines": {
       "task": "ruled_lines",
       "version": "1",
-      "config_hash": "4f706b173995149c"
+      "config_hash": "8e98afcc6ccfb907"
     },
     "layout": {
       "task": "pdftable_finder",
       "version": "4",
-      "config_hash": "33c7053ed8baaf51"
+      "config_hash": "340226968acbc351"
     },
     "tables": {
       "task": "pdftable_cells",
       "version": "4",
-      "config_hash": "351dc1f0d6ff199b"
+      "config_hash": "45d4351484c281d2"
     },
     "table_check": {
       "task": "ruled_table_check",
       "version": "1",
-      "config_hash": "49d9164e34fe06f1"
+      "config_hash": "77b024489bab893f"
     },
     "split": {
       "task": "section_splitter",
@@ -86,7 +96,7 @@
     "roles": {
       "task": "pattern_tagger",
       "version": "1",
-      "config_hash": "a1ce58cb333b48f4"
+      "config_hash": "4c04cc8b8554fcbb"
     },
     "lists": {
       "task": "list_finder",
@@ -111,8 +121,8 @@
   },
   "output": {
     "path": "../../export/build_doc_/201901181447586701.pdf.govdoc.json.zst",
-    "sha256": "acba05b900c7d0d6ca35afe31e280db9920aef619455567f094eb03719c3a110",
-    "size": 80202,
-    "revision": 23
+    "sha256": "b042b566953a5311ca86d7601710659281992aae2e77eaf0b7d1b0a6ee7b74e6",
+    "size": 81204,
+    "revision": 33
   }
 }
