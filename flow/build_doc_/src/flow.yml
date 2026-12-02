@@ -26,6 +26,7 @@ data: {profiles: "${profiles}"}  # src/data/profiles/<version>.json; the registr
 # status record (../output/<name>.status.json) saying why. Difficult documents among them go here, by file id (the
 # portal's URLs do not end in the file's name): file id -> reason.
 exclude: {}
+image_pages: {tag: text_layer, value: bad}  # the pages read as images, counted in each GR's status record (docflow.md §P26a)
 
 flow:
   - name: import
@@ -380,3 +381,13 @@ flow:
   # tables, every value pointing at its words) is made from its GovDoc file when a report asks (mahdept.exports, with
   # the portal's record from ../input/sources.json for what the text does not give); nothing is kept in ../output/
   # but the GovDoc files and the status records.
+
+  # The reports, as steps (the template's decision 52; orgpedia/doc docflow.md §P26f, tool kind report): each GR read
+  # once, when it changed, for all three; their rows kept in ../cache/ (../output/ when small), their files written
+  # once after the GRs, as the commands wrote them (make issues, make repeats, make tables still make each by hand).
+  - name: issues_report
+    task: issues_report  # every issue, one row each: ../logs/info.issues.tsv (the scorecard reads it)
+  - name: repeats_report
+    task: repeats_report  # ../logs/repeats.txt, ../output/set_aside.txt, ../review/benchmark/
+  - name: tables_report
+    task: tables_report  # ../review/tables/columns.tsv
