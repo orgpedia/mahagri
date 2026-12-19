@@ -7,10 +7,16 @@
     "record_hash": "825df8c1946bb45e"
   },
   "state": {
-    "last_revision": 45,
+    "last_revision": 57,
     "edits_file": "rkvy.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {},
+    "steps": {
+      "page_ocr": {
+        "status": "failed",
+        "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/mukund/orgpedia/mahnew/mahagri/flow/build_doc_/input/pdfs/2012-11/rkvy.pdf'",
+        "at": "2026-12-19T15:41:56.183757+00:00"
+      }
+    },
     "steps_seen": {
       "import": "f215758017f27f56c8bf27d804eee6b59dab7bf7a99963d2dfc75dba312f345d f215758017f27f56c8bf27d804eee6b59dab7bf7a99963d2dfc75dba312f345d 1",
       "text": "296018cb9642a0c4 3a96898695b619b6 1",
@@ -21,23 +27,32 @@
       "gcv_page": "- - 0",
       "words": "950130fce62170fc d15b9787d3dd206d 1",
       "text_check": "2ebcc9721441440d 4a0febeffe318862 1",
+      "orient": "85a760a3c6c62a3f c228643eb4cc7338 1",
+      "deskew": "6b8021649e10973b 59435c231f4d7f1d 1",
       "shapes": "df199c1507e2f6fd 8b9c6ee291e8e2b3 1",
+      "turned": "36a52caf836a5f02 24212d87faaaa3c2 1",
+      "ink": "b4e33e6884b7f8d5 24212d87faaaa3c2 1",
       "lines": "9de057ad5779d9ec a0f174996446c8f1 1",
       "layout": "6a5205a99e868338 2d667d3560478ffb 1",
       "tables": "1ab28f2b27669632 452d3704f9f560e4 1",
       "table_check": "fd5f021b5c9a42e1 84ec92bd414fef91 1",
       "split": "123aa185ffeaad0d 6cdd37a3e0722aec 1",
+      "script": "c8932f57a7b41d80 3f774c868e2e5522 1",
       "roles": "2ba59c3647cf5e10 e9b25ae477d39aa3 1",
-      "lists": "66dca8346aa4fb57 269a14a484aaf89c 1",
-      "role_check": "28a3449f7c1d2d7b e97a1f8020e1658b 1",
-      "block_check": "caf4d4058860b1da 5a7ef1fadc2b98df 1",
+      "lists": "3b4722f122685212 6e14553a44e83908 1",
+      "role_check": "b45782f163848a3b f858074a2b62cf6d 1",
+      "block_check": "1ecc3478450e7063 7f862bdf1d5b859d 1",
       "values": "0632866688f061bc f0884752da724e1c 1",
-      "issues_report": "3c013119f699d5b5 - 1",
-      "repeats_report": "27ac472fb72a7e04 - 1",
-      "tables_report": "b5eecd6d43d8609a - 1"
+      "main_text": "712c80e8a02906c1 03f298e0194a9866 1",
+      "personal": "aa088177e4bc74a1 bb578751b3928016 1",
+      "mask": "4278458dc0d98486 6a8a9f87b1e34517 1",
+      "text_grade": "3c5ff92692d76196 0d49ede1c5402690 1",
+      "issues_report": "b641177d911722bd - 1",
+      "repeats_report": "1358321d882e60c8 - 1",
+      "tables_report": "1320dd8c28a274ac - 1"
     }
   },
-  "status": "done",
+  "status": "failed",
   "issues": {
     "total": 5,
     "by_code": {
@@ -148,17 +163,65 @@
       "task": "pdf_shapes",
       "version": "1",
       "config_hash": "36998248cd95227f"
+    },
+    "orient": {
+      "task": "page_orienter",
+      "version": "2",
+      "config_hash": "0dbfbe0c20dd53da"
+    },
+    "deskew": {
+      "task": "page_deskewer",
+      "version": "2",
+      "config_hash": "0dc32dc3e69c1fc4"
+    },
+    "turned": {
+      "task": "turned_check",
+      "version": "1",
+      "config_hash": "d15926ac34b96c47"
+    },
+    "ink": {
+      "task": "ink_classifier",
+      "version": "1",
+      "config_hash": "ac5e4f492f9516f9"
+    },
+    "script": {
+      "task": "script_identifier",
+      "version": "1",
+      "config_hash": "3577669989c9c5c7"
+    },
+    "main_text": {
+      "task": "main_text",
+      "version": "1",
+      "config_hash": "85b88d67ca0f7b7b"
+    },
+    "personal": {
+      "task": "personal_tagger",
+      "version": "1",
+      "config_hash": "603e12ab09ae4677"
+    },
+    "mask": {
+      "task": "masker",
+      "version": "1",
+      "config_hash": "ee6f750fa0f804f1"
+    },
+    "text_grade": {
+      "task": "text_grader",
+      "version": "1",
+      "config_hash": "a33ee71da8497b2c"
     }
   },
   "output": {
     "path": "../../export/build_doc_/rkvy.pdf.govdoc.json.zst",
-    "sha256": "dc08248858cdda0577c013f510e70924dea3c798597a74a1b13ed0a3ae78987d",
-    "sha1": "ILL3M4KDD54ICZYRLGFIBR6ZQCSIDPZR",
-    "size": 31698,
-    "revision": 45
+    "sha256": "0dc2ebb05ad3a4109aa61273b498405978aa35d2e0af9e89a03915c57dd7b412",
+    "sha1": "E4ZCFYTRH62LDCWZIBELKROL4NK6XDUY",
+    "size": 34322,
+    "revision": 57
   },
   "pages": 3,
   "image_pages": 3,
-  "fingerprint_applies": "4f093582ffd9ba6a",
-  "fingerprint": "537a4fbe5c416f83"
+  "fingerprint_applies": "3c7a0b3916bb526c",
+  "problem": {
+    "step": "page_ocr",
+    "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/mukund/orgpedia/mahnew/mahagri/flow/build_doc_/input/pdfs/2012-11/rkvy.pdf'"
+  }
 }
